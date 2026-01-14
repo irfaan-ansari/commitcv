@@ -3,7 +3,7 @@
 ### A GitHub-Powered Portfolio & MDX Blog
 
 > Your portfolio should reflect what you’re _actually_ building.  
-> **CommitCV updates itself using GitHub — and lets you write with MDX.**
+> **CommitCV updates itself using GitHub — and lets you write blog with MDX.**
 
 ![CommitCV Banner](https://banner-url)
 
@@ -13,9 +13,9 @@
 
 **CommitCV** is a developer portfolio that automatically syncs with your **GitHub activity** and includes a **built-in MDX blog**.
 
-No CMS.  
-No manual updates.  
-Your GitHub + your writing = your personal site.
+- No CMS.
+- No manual updates.
+- Your GitHub + your writing = your personal site.
 
 ---
 
@@ -76,6 +76,8 @@ export const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL;
 ```
 
+---
+
 ## ✍️ Built-in MDX Blog
 
 Write blog posts using MDX:
@@ -85,6 +87,8 @@ Write blog posts using MDX:
 - Custom components
 - Perfect for dev blogging
   Just drop files into the content/blog directory and publish.
+
+---
 
 ## 🚀 Getting Started
 
@@ -97,9 +101,11 @@ npm run dev
 
 Create .env:
 
+```
 GITHUB_BASE_URL=https://api.github.com/graphql/
 GITHUB_TOKEN=your_github_token
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
+```
 
 Your portfolio is live 🔥
 
