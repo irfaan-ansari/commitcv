@@ -1,0 +1,40 @@
+---
+title: "Designing Clean and Scalable APIs"
+excerpt: "Principles for building APIs that scale and stay maintainable."
+date: "2026-01-07"
+tags: ["api", "backend"]
+---
+
+A good API feels boring. A bad API becomes technical debt very quickly.
+
+{/* more */}
+
+## Use clear resource names
+
+```http
+GET /users
+GET /users/:id
+POST /users
+```
+
+Avoid verbs in URLs:
+
+- ❌ `/getUser`
+- ✅ `/users/:id`
+
+## Keep responses predictable
+
+```json
+{
+  "data": {},
+  "error": null
+}
+```
+
+## Version early
+
+Even if you don’t need v2 yet, future you will thank you.
+
+```http
+/api/v1/posts
+```

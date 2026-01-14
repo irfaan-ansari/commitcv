@@ -1,0 +1,33 @@
+---
+title: "Why Server Components Matter in Modern React"
+excerpt: "Understanding React Server Components and why they change everything."
+date: "2026-01-05"
+tags: ["react", "nextjs"]
+---
+
+React Server Components are not just another optimization. They fundamentally change how we build apps.
+
+{/* more */}
+
+## The problem with client-heavy apps
+
+Traditional SPAs:
+
+- Ship too much JavaScript
+- Fetch data on the client
+- Hurt performance on slow devices
+
+## Server Components fix this
+
+Server Components:
+
+- Run on the server
+- Fetch data securely
+- Send zero JS to the client
+
+```tsx
+export default async function Page() {
+  const data = await getPosts();
+  return <Posts posts={data} />;
+}
+```
